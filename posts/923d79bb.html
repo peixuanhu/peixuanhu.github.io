@@ -1,0 +1,826 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-default-color-scheme=light>
+
+
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="apple-touch-icon" sizes="76x76" href="/img/avatar.png">
+  <link rel="icon" href="/img/avatar.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#2f4154">
+  <meta name="author" content="Peixuan Hu">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content="什么是挂留和弦挂留和弦（suspended chord，简写 sus）把三和弦的三音换成二度音或四度音。二度和四度都从和弦根音算起。少了三音，和弦的大、小色彩就没那么明显。    和弦 构成 以 C 为根音    sus2 根音 + 大二度 + 纯五度 C–D–G   sus4 根音 + 纯四度 + 纯五度 C–F–G   和弦标记只写 sus 时，通常指 sus4。7sus4 则在 sus4 上">
+<meta property="og:type" content="article">
+<meta property="og:title" content="挂留和弦">
+<meta property="og:url" content="https://peixuanhu.github.io/posts/923d79bb.html">
+<meta property="og:site_name" content="Peixuan&#39;s Page">
+<meta property="og:description" content="什么是挂留和弦挂留和弦（suspended chord，简写 sus）把三和弦的三音换成二度音或四度音。二度和四度都从和弦根音算起。少了三音，和弦的大、小色彩就没那么明显。    和弦 构成 以 C 为根音    sus2 根音 + 大二度 + 纯五度 C–D–G   sus4 根音 + 纯四度 + 纯五度 C–F–G   和弦标记只写 sus 时，通常指 sus4。7sus4 则在 sus4 上">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-11-28T07:22:38.000Z">
+<meta property="article:modified_time" content="2026-11-28T15:57:26.238Z">
+<meta property="article:author" content="Peixuan Hu">
+<meta property="article:tag" content="乐理">
+<meta property="article:tag" content="和声">
+<meta name="twitter:card" content="summary_large_image">
+  
+  
+    <meta name="referrer" content="no-referrer-when-downgrade">
+  
+  
+  <title>挂留和弦 - Peixuan&#39;s Page</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/github-markdown-css/4.0.0/github-markdown.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/hint.css/2.7.0/hint.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1749284_hj8rtnfg7um.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1736178_lbnruvf0jn.css">
+
+
+<link  rel="stylesheet" href="/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
+  
+
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"peixuanhu.github.io","root":"/","version":"1.9.5","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"left","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":6},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false}},"search_path":"/local-search.xml","include_content_in_search":true};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/js/utils.js" ></script>
+  <script  src="/js/color-schema.js" ></script>
+  
+
+
+  
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>Peixuan&#39;s Blog</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/">
+                <i class="iconfont icon-home-fill"></i>
+                <span>Home</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>Archives</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/">
+                <i class="iconfont icon-category-fill"></i>
+                <span>Categories</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/tags/">
+                <i class="iconfont icon-tags-fill"></i>
+                <span>Tags</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/">
+                <i class="iconfont icon-user-fill"></i>
+                <span>About</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('/img/default.png') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="挂留和弦"></span>
+          
+        </div>
+
+        
+          
+  <div class="mt-3">
+    
+    
+      <span class="post-meta">
+        <i class="iconfont icon-date-fill" aria-hidden="true"></i>
+        <time datetime="2026-11-28 15:22" pubdate>
+          November 28, 2026 pm
+        </time>
+      </span>
+    
+  </div>
+
+  <div class="mt-1">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-chart"></i>
+        
+          1.7k words
+        
+      </span>
+    
+
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-clock-fill"></i>
+        
+        
+        
+          14 mins
+        
+      </span>
+    
+
+    
+    
+      
+        <span id="busuanzi_container_page_pv" style="display: none">
+          <i class="iconfont icon-eye" aria-hidden="true"></i>
+          <span id="busuanzi_value_page_pv"></span> views
+        </span>
+        
+      
+    
+  </div>
+
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+</div>
+
+  </header>
+
+  <main>
+    
+      
+
+<div class="container-fluid nopadding-x">
+  <div class="row nomargin-x">
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar" style="padding-left: 2rem; margin-right: -1rem">
+    <div id="toc">
+  <p class="toc-header">
+    <i class="iconfont icon-list"></i>
+    <span>Table of Contents</span>
+  </p>
+  <div class="toc-body" id="toc-body"></div>
+</div>
+
+
+
+  </aside>
+
+
+    </div>
+
+    <div class="col-lg-8 nopadding-x-md">
+      <div class="container nopadding-x-md" id="board-ctn">
+        <div id="board">
+          <article class="post-content mx-auto">
+            <h1 id="seo-header">挂留和弦</h1>
+            
+            
+              <div class="markdown-body">
+                
+                <h2 id="什么是挂留和弦"><a href="#什么是挂留和弦" class="headerlink" title="什么是挂留和弦"></a>什么是挂留和弦</h2><p>挂留和弦（suspended chord，简写 <code>sus</code>）把三和弦的<strong>三音换成二度音或四度音</strong>。二度和四度都从和弦根音算起。少了三音，和弦的大、小色彩就没那么明显。</p>
+<table>
+<thead>
+<tr>
+<th>和弦</th>
+<th>构成</th>
+<th>以 C 为根音</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>sus2</code></td>
+<td>根音 + 大二度 + 纯五度</td>
+<td>C–D–G</td>
+</tr>
+<tr>
+<td><code>sus4</code></td>
+<td>根音 + 纯四度 + 纯五度</td>
+<td>C–F–G</td>
+</tr>
+</tbody></table>
+<p>和弦标记只写 <code>sus</code> 时，通常指 <code>sus4</code>。<code>7sus4</code> 则在 <code>sus4</code> 上再加一个小七度音，比如 <code>G7sus4</code> 是 G–C–D–F。</p>
+<h2 id="常见搭配和例子"><a href="#常见搭配和例子" class="headerlink" title="常见搭配和例子"></a>常见搭配和例子</h2><ol>
+<li><p><strong>搭同根的大三或小三和弦。</strong> 弹 <code>C → Csus4 → C</code>，保留 C、G，只让 E → F → E。<code>Csus4</code> 有一点悬着的感觉，F 回到 E 时就放松下来。</p>
+<p>换成小三和弦，可以弹 <code>Am → Asus2 → Am</code>，保留 A、E，只让 C → B → C。<code>Asus2</code> 听起来比较开阔，回到 <code>Am</code> 时小调色彩重新变得明显。这两种都适合在同一个和弦上多停几拍，给伴奏加一点变化。</p>
+</li>
+<li><p><strong>搭属七和弦，再回主和弦。</strong> C 大调里弹 <code>Dm7 → G7sus4 → G7 → C</code>。从 <code>G7sus4</code> 到 <code>G7</code>，只把 C 降半音到 B。回主和弦时，再让导音 B 上行半音到 C。<code>G7sus4</code> 先延后导音的出现，到了 <code>G7</code>，B 和 F 形成三全音，回主和弦的方向更明确。适合用在句末，让收尾多一层张力。</p>
+</li>
+<li><p><strong>搭不同根音的和弦，留住旋律音。</strong> 弹 <code>C → Gsus4 → Am → F</code>，四个和弦都含 C，可以让最高声部一直停在 C。<code>Gsus4</code> 直接接 <code>Am</code> 时，C 从 <code>Gsus4</code> 的四音变成 <code>Am</code> 的三音。这个共同音让五级到六级的转换听起来更连贯，适合旋律停在同一个音上的循环伴奏。</p>
+</li>
+</ol>
+<h2 id="对照着弹"><a href="#对照着弹" class="headerlink" title="对照着弹"></a>对照着弹</h2><h3 id="sus2-和-add9"><a href="#sus2-和-add9" class="headerlink" title="sus2 和 add9"></a>sus2 和 add9</h3><p>弹 <code>C → Csus2 → Cadd9</code>。左手一直按 C，右手依次弹 E–G、G–D、E–G–D。后两下的 D 都放在最高处，听最后加回三音 E 的变化。</p>
+<h3 id="给旋律配和弦"><a href="#给旋律配和弦" class="headerlink" title="给旋律配和弦"></a>给旋律配和弦</h3><p>左手按住 C–G，右手先弹 F，再弹 E，就是 <code>Csus4 → C</code>。如果旋律停在 D，左手照旧，右手弹 E–D（D 在上），就是 <code>Cadd9</code>。</p>
+<h3 id="古典和声里的-4–3-延留"><a href="#古典和声里的-4–3-延留" class="headerlink" title="古典和声里的 4–3 延留"></a>古典和声里的 4–3 延留</h3><p>弹 <code>F → Csus4 → C</code>。左手弹 F → C → C，右手弹 A–C–F → G–F → G–E。低音换到 C 时，右手最高的 F 继续按住，下一拍才落到 E。相对 C 低音，F 是四度，E 是三度。</p>
+<h3 id="换到-D-大调"><a href="#换到-D-大调" class="headerlink" title="换到 D 大调"></a>换到 D 大调</h3><p>弹 <code>Em7 → A7sus4 → A7 → D</code>。左手弹 E、A–E、A–E、D，右手依次弹 G–B–D、G–A–D、G–A–C♯、F♯–A–D。收尾时听最高音 D → C♯ → D。再跳过 <code>A7</code> 弹一遍，这次最高音一直停在 D，听听结尾有什么区别。</p>
+<h2 id="曲子里怎么用"><a href="#曲子里怎么用" class="headerlink" title="曲子里怎么用"></a>曲子里怎么用</h2><p>挂留和弦的地方有提示音。</p>
+<h3 id="Queen《Crazy-Little-Thing-Called-Love》（D-大调）"><a href="#Queen《Crazy-Little-Thing-Called-Love》（D-大调）" class="headerlink" title="Queen《Crazy Little Thing Called Love》（D 大调）"></a>Queen《Crazy Little Thing Called Love》（D 大调）</h3><p>前奏把同一个音型刷四小节。每小节先刷两下 <code>D</code>，第三下是 <code>Dsus4</code>，下一下就回 <code>D</code>。写成 <code>D → Dsus4 → D</code> 时，前两下 <code>D</code> 合写成一个。 <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=DiVx1ip3Cw0">原录音</a> · <a target="_blank" rel="noopener" href="https://skegnessguitarteacher.com/wp-content/uploads/2023/10/CRAZY-LITTLE-THING-CALLED-LOVE-QUEEN-WITH-TAB.pdf">开头吉他谱</a></p>
+<p>试听用吉他音色，按 <strong>154 BPM</strong> 的摇摆节奏刷。每一下都扫完整个和弦。<code>D</code> 的音从低到高是 D–A–D–F♯，<code>Dsus4</code> 是 D–A–D–G。每小节第二拍扫到 <code>Dsus4</code> 时会响一声提示音。 <a target="_blank" rel="noopener" href="https://www.beatport.com/track/crazy-little-thing-called-love/20992661">录音版本速度</a></p>
+<p><audio controls preload="none" src="/audio/post-assets/music/harmony/suspended-chords/queen-dsus4.m4a"></audio></p>
+<h3 id="Tom-Petty《Free-Fallin’》（F-大调）"><a href="#Tom-Petty《Free-Fallin’》（F-大调）" class="headerlink" title="Tom Petty《Free Fallin’》（F 大调）"></a>Tom Petty《Free Fallin’》（F 大调）</h3><p>前奏第一轮是 <code>F → B♭sus2 → F → Csus4</code>，然后回 <code>F</code>。试听按约 <strong>84 BPM</strong> 刷前奏四小节，弹的是变调夹夹在一品的节奏吉他声部。 <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=PIuAFrLeXfY">原录音</a> · <a target="_blank" rel="noopener" href="https://music-by-the-measures.com/free-fallin-tom-petty-song-breakdown/">节奏吉他分谱</a></p>
+<p>从低到高，<code>B♭sus2</code> 响 B♭–F–B♭–C–F，<code>Csus4</code> 响 C–G–C–C–F。两次换和弦时，最高音都是 F。</p>
+<p><audio controls preload="none" src="/audio/post-assets/music/harmony/suspended-chords/free-fallin.m4a"></audio></p>
+<h3 id="Oasis《Wonderwall》（前奏-F♯-小调）"><a href="#Oasis《Wonderwall》（前奏-F♯-小调）" class="headerlink" title="Oasis《Wonderwall》（前奏 F♯ 小调）"></a>Oasis《Wonderwall》（前奏 F♯ 小调）</h3><p>试听按约 <strong>88 BPM</strong> 刷前奏前四小节。每轮的实音是 <code>F♯m7 → A → Esus4 → B7sus4</code>。吉他把变调夹夹在二品，手型是 <code>Em7 → G → Dsus4 → A7sus4</code>。 <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=rj5wZqReXQE">原录音</a> · <a target="_blank" rel="noopener" href="https://guitar-wizard.com/score/WONDER-WALL%EF%BC%88%E3%83%AF%E3%83%B3%E3%83%80%E3%83%BC%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB%EF%BC%89%3AOASIS%EF%BC%88%E3%82%AA%E3%82%A2%E3%82%B7%E3%82%B9%EF%BC%89.pdf">前奏吉他谱</a></p>
+<p>从低到高，<code>Esus4</code> 响 B–E–B–E–A，<code>B7sus4</code> 响 B–F♯–A–E–A。听最上面的 E、A 怎么留在四个和弦里，也可以留意换手型时扫过的空弦。</p>
+<p><audio controls preload="none" src="/audio/post-assets/music/harmony/suspended-chords/wonderwall.m4a"></audio></p>
+<h3 id="维瓦尔第《四季·冬》第二乐章（Largo，E♭-大调）"><a href="#维瓦尔第《四季·冬》第二乐章（Largo，E♭-大调）" class="headerlink" title="维瓦尔第《四季·冬》第二乐章（Largo，E♭ 大调）"></a>维瓦尔第《四季·冬》第二乐章（Largo，E♭ 大调）</h3><p>《冬》是 F 小调协奏曲。试听按总谱弹慢板的前三小节，速度参照蔡珂宜这版。提示音在第 2 小节第 3 拍（约 <strong>0:10.7</strong>）。前面是 <code>B♭7</code>，低音换到 E♭ 时，独奏小提琴再奏一次 A♭，后半拍才落到 G。这是主和弦上的 4–3 延留，拨弦伴奏里已经有 G。 <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Dnrjvw2FJpw">蔡珂宜与新加坡交响乐团</a> · <a target="_blank" rel="noopener" href="https://www.pentatonemusic.com/wp-content/uploads/samples/5187062/PTC5187062_01_11_044k_2ch_60sec.mp3">唱片试听</a> · <a target="_blank" rel="noopener" href="https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=351">总谱</a></p>
+<p><audio controls preload="none" src="/audio/post-assets/music/harmony/suspended-chords/vivaldi-winter-largo.m4a"></audio></p>
+
+                
+              </div>
+            
+            <hr/>
+            <div>
+              <div class="post-metas my-3">
+  
+    <div class="post-meta mr-3 d-flex align-items-center">
+      <i class="iconfont icon-category"></i>
+      
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/music/" class="category-chain-item">music</a>
+  
+  
+    <span>></span>
+    
+  <a href="/categories/music/harmony/" class="category-chain-item">harmony</a>
+  
+  
+
+  
+
+      </span>
+    
+  
+</span>
+
+    </div>
+  
+  
+    <div class="post-meta">
+      <i class="iconfont icon-tags"></i>
+      
+        <a href="/tags/%E4%B9%90%E7%90%86/" class="print-no-link">#乐理</a>
+      
+        <a href="/tags/%E5%92%8C%E5%A3%B0/" class="print-no-link">#和声</a>
+      
+    </div>
+  
+</div>
+
+
+              
+  
+
+  <div class="license-box my-3">
+    <div class="license-title">
+      <div>挂留和弦</div>
+      <div>https://peixuanhu.github.io/posts/923d79bb.html</div>
+    </div>
+    <div class="license-meta">
+      
+        <div class="license-meta-item">
+          <div>Author</div>
+          <div>Peixuan Hu</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>Posted on</div>
+          <div>November 28, 2026</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>Updated on</div>
+          <div>November 28, 2026</div>
+        </div>
+      
+      
+        <div class="license-meta-item">
+          <div>Licensed under</div>
+          <div>
+            
+              
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="BY - Attribution">
+                    <i class="iconfont icon-by"></i>
+                  </span>
+                </a>
+              
+            
+          </div>
+        </div>
+      
+    </div>
+    <div class="license-icon iconfont"></div>
+  </div>
+
+
+
+              
+                <div class="post-prevnext my-3">
+                  <article class="post-prev col-6">
+                    
+                    
+                      <a href="/posts/e44dff9c.html" title="add9 和弦">
+                        <i class="iconfont icon-arrowleft"></i>
+                        <span class="hidden-mobile">add9 和弦</span>
+                        <span class="visible-mobile">Previous</span>
+                      </a>
+                    
+                  </article>
+                  <article class="post-next col-6">
+                    
+                    
+                      <a href="/posts/86abbb4c.html" title="效果器笔记｜Sidechain 侧链压缩">
+                        <span class="hidden-mobile">效果器笔记｜Sidechain 侧链压缩</span>
+                        <span class="visible-mobile">Next</span>
+                        <i class="iconfont icon-arrowright"></i>
+                      </a>
+                    
+                  </article>
+                </div>
+              
+            </div>
+
+            
+  
+  
+    <article id="comments" lazyload>
+      
+  <script type="text/javascript">
+    Fluid.utils.loadComments('#comments', function() {
+      var light = 'github-light';
+      var dark = 'github-dark';
+      var schema = document.documentElement.getAttribute('data-user-color-scheme');
+      if (schema === 'dark') {
+        schema = dark;
+      } else {
+        schema = light;
+      }
+      window.UtterancesThemeLight = light;
+      window.UtterancesThemeDark = dark;
+      var s = document.createElement('script');
+      s.setAttribute('src', 'https://utteranc.es/client.js');
+      s.setAttribute('repo', 'peixuanhu/peixuanhu.github.io');
+      s.setAttribute('issue-term', 'pathname');
+      
+      s.setAttribute('label', 'utterances');
+      
+      s.setAttribute('theme', schema);
+      s.setAttribute('crossorigin', 'anonymous');
+      document.getElementById('comments').appendChild(s);
+    })
+  </script>
+  <noscript>Please enable JavaScript to view the comments</noscript>
+
+
+    </article>
+  
+
+
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+  
+  
+
+
+
+
+
+
+
+
+
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">Search</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">Keyword</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+       <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a> 
+    </div>
+  
+  
+    <div class="statistics">
+  
+  
+
+  
+    
+      <span id="busuanzi_container_site_pv" style="display: none">
+        Views: 
+        <span id="busuanzi_value_site_pv"></span>
+        
+      </span>
+    
+    
+      <span id="busuanzi_container_site_uv" style="display: none">
+        Visitors: 
+        <span id="busuanzi_value_site_uv"></span>
+        
+      </span>
+    
+    
+  
+</div>
+
+  
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+  
+    <script  src="/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.20.1/tocbot.min.js', function() {
+    var toc = jQuery('#toc');
+    if (toc.length === 0 || !window.tocbot) { return; }
+    var boardCtn = jQuery('#board-ctn');
+    var boardTop = boardCtn.offset().top;
+
+    window.tocbot.init(Object.assign({
+      tocSelector     : '#toc-body',
+      contentSelector : '.markdown-body',
+      linkClass       : 'tocbot-link',
+      activeLinkClass : 'tocbot-active-link',
+      listClass       : 'tocbot-list',
+      isCollapsedClass: 'tocbot-is-collapsed',
+      collapsibleClass: 'tocbot-is-collapsible',
+      scrollSmooth    : true,
+      includeTitleTags: true,
+      headingsOffset  : -boardTop,
+    }, CONFIG.toc));
+    if (toc.find('.toc-list-item').length > 0) {
+      toc.css('visibility', 'visible');
+    }
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('tocbot' in window) {
+        tocbot.refresh();
+        var toc = jQuery('#toc');
+        if (toc.length === 0 || !tocbot) {
+          return;
+        }
+        if (toc.find('.toc-list-item').length > 0) {
+          toc.css('visibility', 'visible');
+        }
+      }
+    });
+  });
+</script>
+
+
+  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
+
+  <script>Fluid.plugins.codeWidget();</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/4.3.1/anchor.min.js', function() {
+    window.anchors.options = {
+      placement: CONFIG.anchorjs.placement,
+      visible  : CONFIG.anchorjs.visible
+    };
+    if (CONFIG.anchorjs.icon) {
+      window.anchors.options.icon = CONFIG.anchorjs.icon;
+    }
+    var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+    var res = [];
+    for (var item of el) {
+      res.push('.markdown-body > ' + item.trim());
+    }
+    if (CONFIG.anchorjs.placement === 'left') {
+      window.anchors.options.class = 'anchorjs-link-left';
+    }
+    window.anchors.add(res.join(', '));
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('anchors' in window) {
+        anchors.removeAll();
+        var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+        var res = [];
+        for (var item of el) {
+          res.push('.markdown-body > ' + item.trim());
+        }
+        if (CONFIG.anchorjs.placement === 'left') {
+          anchors.options.class = 'anchorjs-link-left';
+        }
+        anchors.add(res.join(', '));
+      }
+    });
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js', function() {
+    Fluid.plugins.fancyBox();
+  });
+</script>
+
+
+  <script>Fluid.plugins.imageCaption();</script>
+
+  
+      <script>
+        if (!window.MathJax) {
+          window.MathJax = {
+            tex    : {
+              inlineMath: { '[+]': [['$', '$']] }
+            },
+            loader : {
+              load: ['ui/lazy']
+            },
+            options: {
+              renderActions: {
+                insertedScript: [200, () => {
+                  document.querySelectorAll('mjx-container').forEach(node => {
+                    let target = node.parentNode;
+                    if (target.nodeName.toLowerCase() === 'li') {
+                      target.parentNode.classList.add('has-jax');
+                    }
+                  });
+                }, '', false]
+              }
+            }
+          };
+        } else {
+          MathJax.startup.document.state(0);
+          MathJax.texReset();
+          MathJax.typeset();
+          MathJax.typesetPromise();
+        }
+
+        Fluid.events.registerRefreshCallback(function() {
+          if ('MathJax' in window && MathJax.startup.document && typeof MathJax.startup.document.state === 'function') {
+            MathJax.startup.document.state(0);
+            MathJax.texReset();
+            MathJax.typeset();
+            MathJax.typesetPromise();
+          }
+        });
+      </script>
+    
+
+  <script  src="https://lib.baomitu.com/mathjax/3.2.2/es5/tex-mml-chtml.js" ></script>
+
+  <script  src="/js/local-search.js" ></script>
+
+  <script defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js" ></script>
+
+
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">Blog works best with JavaScript enabled</div>
+  </noscript>
+</body>
+</html>
