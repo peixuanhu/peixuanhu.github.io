@@ -4,6 +4,89 @@
   
   
   <entry>
+    <title>大六和弦</title>
+    <link href="/posts/7ee995a1.html"/>
+    <url>/posts/7ee995a1.html</url>
+    
+    <content type="html"><![CDATA[<h2 id="什么是大六和弦"><a href="#什么是大六和弦" class="headerlink" title="什么是大六和弦"></a>什么是大六和弦</h2><p><strong>大六和弦是在大三和弦上加一个大六度音。</strong> 以 <code>F6</code> 为例，先弹 F–A–C，再加 D。从根音 F 往上到 D，相隔九个半音。A 仍是大三和弦的三音，附加的 D 可以放在不同的八度。给三和弦加音的另一种写法见 <a href="/posts/e44dff9c.html">add9 和弦</a>。</p><h2 id="F6、F-A-和-Dm7"><a href="#F6、F-A-和-Dm7" class="headerlink" title="F6、F&#x2F;A 和 Dm7"></a>F6、F&#x2F;A 和 Dm7</h2><table><thead><tr><th>和弦</th><th>构成</th><th>和弦音</th></tr></thead><tbody><tr><td><code>F</code></td><td>F 大三和弦</td><td>F–A–C</td></tr><tr><td><code>F6</code></td><td>F 大三和弦 + 大六度</td><td>F–A–C–D</td></tr><tr><td><code>F/A</code></td><td>F 大三和弦第一转位，A 在低音</td><td>A–C–F</td></tr><tr><td><code>Dm7</code></td><td>D 小三和弦 + 小七度</td><td>D–F–A–C</td></tr></tbody></table><p>古典和声里说的「六和弦」通常指三和弦的第一转位。以 <code>F/A</code> 为例，从低音 A 到根音 F 是六度。常见和弦符号 <code>F6</code> 里的 <code>6</code> 指的是从根音 F 到附加音 D 的大六度。第一转位的用法见 <a href="/posts/12494fc8.html">和弦的转位</a>。</p><p><code>F6</code> 和 <code>Dm7</code> 含有同样四个音。给这组音标记和弦时，可以先听低音，再听前后的进行是把 F 还是 D 听成根音。</p><h2 id="对照着弹"><a href="#对照着弹" class="headerlink" title="对照着弹"></a>对照着弹</h2><h3 id="听加进来的-D"><a href="#听加进来的-D" class="headerlink" title="听加进来的 D"></a>听加进来的 D</h3><p>左手固定弹 F3–C4，右手先弹 A4，再加 D5，最后松开 D5，就是 <code>F → F6 → F</code>。留意低音和三音都留在原位时，高处的 D 给主和弦添了什么色彩。</p><h3 id="从四级-B♭-回到主和弦-F6"><a href="#从四级-B♭-回到主和弦-F6" class="headerlink" title="从四级 B♭ 回到主和弦 F6"></a>从四级 B♭ 回到主和弦 F6</h3><p>在 F 大调里，<code>B♭ → F6</code> 是<strong>四级到一级</strong>的走向。<code>B♭</code> 是下属和弦（B♭–D–F），<code>F6</code> 是加了大六度音 D 的主和弦（F–A–C–D）。</p><ol><li><strong>先弹 <code>B♭</code>。</strong> 左手弹 B♭2 和 F3，右手弹 D4。旋律 D4 是 <code>B♭</code> 的三音。</li><li><strong>再弹 <code>F6</code>。</strong> 左手换成 F2 和 C3。右手按住原来的 D4，在它下方加一个 A3。A 是主和弦的三音，D 则成了 <code>F6</code> 的六音。</li></ol><p>换和弦时，最低音从 B♭2 下行到主音 F2，最高音 D4 一直按住。乐句如果停在 D，这样就能让伴奏回到主和弦，同时保留旋律的落点。</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>music</category>
+      
+      <category>harmony</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>乐理</tag>
+      
+      <tag>和声</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>效果器笔记｜EQ 均衡</title>
+    <link href="/posts/7e51ccb7.html"/>
+    <url>/posts/7e51ccb7.html</url>
+    
+    <content type="html"><![CDATA[<p>同一段钢琴，独奏时听起来厚实，放进编曲里有时会显得闷。EQ（均衡器）可以单独调某一段频率的音量。比如稍微削弱钢琴的低中频，和弦的厚度会收一点，上面的旋律就更容易听清。</p><span id="more"></span><h2 id="对比试听"><a href="#对比试听" class="headerlink" title="对比试听"></a>对比试听</h2><p>两段是同一段钢琴。B 用钟形滤波在 <strong>280 Hz</strong> 附近削了 <strong>7 dB</strong>，并补偿了输出电平，使两段的整体音量接近。先听左手和弦按下去时的厚度，再听右手旋律有多容易从和弦里分辨出来。实际混音可以从削 <strong>2–3 dB</strong> 试起。</p><p><strong>A · 钢琴原声</strong></p><p><audio controls preload="none" src="/audio/post-assets/music/eq/eq-off.m4a"></audio></p><p><strong>B · 削减低中频后的钢琴</strong></p><p><audio controls preload="none" src="/audio/post-assets/music/eq/eq-on.m4a"></audio></p><p>钢琴音源使用 Gonzalo 和 Roberto 录制的 Kawai 立式钢琴采样。 <a href="https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#UprightKW">FreePats Upright Piano KW（CC0）</a></p><h3 id="练耳版"><a href="#练耳版" class="headerlink" title="练耳版"></a>练耳版</h3><p>如果刚才两段听起来差不多，先听这个十秒的版本。同一句钢琴交替播两遍，顺序是<strong>厚 → 薄 → 厚 → 薄</strong>。厚的版本在 280 Hz 提升 12 dB，薄的版本在同一处削减 12 dB，两边的整体音量调到接近。</p><p><audio controls preload="none" src="/audio/post-assets/music/eq/eq-ear-training.m4a"></audio></p><p>留意约 <strong>2.6 秒</strong>后的第一次切换。盯住和弦落键后半秒的声音，听它一下子变轻了多少。能跟上这次切换后，再回听上面的原声和 EQ 版，找同一种变化。</p><h2 id="三个参数怎么听"><a href="#三个参数怎么听" class="headerlink" title="三个参数怎么听"></a>三个参数怎么听</h2><table><thead><tr><th>参数</th><th>听什么</th></tr></thead><tbody><tr><td>Frequency（频率）</td><td>选要调的位置。以钟形滤波为例，中心频率移到哪里，那里改变得最多。</td></tr><tr><td>Gain（增益）</td><td>决定提升或削减多少。可以一边把增益往下调，一边听声音从厚实到偏薄的变化。</td></tr><tr><td>Q（带宽控制）</td><td>决定中心频率两边有多少声音一起受影响。钟形滤波的 Q 越高，影响范围越窄。</td></tr></tbody></table><p>滤波形状也值得记住。<strong>Peak &#x2F; Bell（钟形）</strong>适合调一段频率，<strong>Shelf（搁架）</strong>适合整体抬高或压低高音端、低音端，<strong>Low Cut（低切，也叫高通）</strong>则逐渐衰减截止频率以下的声音。 <a href="https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en/_shared/topics/plug_ref/studio_eq/studio_eq_r.html">Steinberg StudioEQ 参数与滤波类型</a></p><h2 id="Cubase-实操"><a href="#Cubase-实操" class="headerlink" title="Cubase 实操"></a>Cubase 实操</h2><ol><li>在钢琴轨的 <code>Inserts</code> 里加 <code>StudioEQ</code>，打开一个 <code>Peak</code> 频段。可以先设 <code>Freq</code> 为 280 Hz、<code>Gain</code> 为 −3 dB、<code>Q</code> 约 1。</li><li>循环播放钢琴最密的两小节。只移动 <code>Freq</code>，听中心频率在 200–400 Hz 之间变化时，哪一处最能减少闷感。这段范围用于练耳，换了音色和声部就重新找。</li><li>打开其他音轨，把 EQ 开关来回切换，并把两边的音量调到接近。听钢琴在整段编曲里是否更合适。如果琴声已经偏薄，就把削减量调小。</li></ol>]]></content>
+    
+    
+    <categories>
+      
+      <category>music</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>效果器</tag>
+      
+      <tag>Cubase</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>编曲笔记｜副歌前的减法与留白</title>
+    <link href="/posts/ddabfb0e.html"/>
+    <url>/posts/ddabfb0e.html</url>
+    
+    <content type="html"><![CDATA[<p>在一首快节奏的电子摇滚里，主歌可能已经有失真吉他、重合成贝斯和飞快的鼓。副歌要听起来更大，可以先改它前面的两小节。<strong>撤掉密集的鼓、铺满左右的吉他和持续的低音，保留主旋律和能跟着数拍的节奏。把失真、低频和宽声像留到副歌一起回来。</strong></p><span id="more"></span><h2 id="预副歌要撤掉什么"><a href="#预副歌要撤掉什么" class="headerlink" title="预副歌要撤掉什么"></a>预副歌要撤掉什么</h2><p>主歌的快感来自持续的细分和切分重音。进预副歌时，速度和拍号可以照旧，先让踩镲的十六分音符停下来。接着撤掉持续的合成贝斯，把左右两边的吉他收掉。这样同时腾出了节奏上的空隙、低频和两侧的位置。</p><p>保留一个居中的短脉冲，例如只在第 1、3 拍敲一下的闷底鼓。再用短弦乐重复主歌 riff 末尾的两个音，让听众在换了音色之后还能认出这个动机。到了副歌，让完整的底鼓和贝斯回归，两条分别演奏的节奏吉他分到左右。主唱留在中间，等副歌第二句再让叠和声进来，第一句的旋律会更容易听清。</p><h2 id="原曲试听｜Blur《Song-2》"><a href="#原曲试听｜Blur《Song-2》" class="headerlink" title="原曲试听｜Blur《Song 2》"></a>原曲试听｜Blur《Song 2》</h2><p>从 <strong>0:36</strong> 开始，听完第一段主歌的后半截，再听约 <strong>0:44</strong> 回来的副歌。主歌里人声下面是较轻的吉他和鼓，到了副歌，吉他变得粗粝，贝斯也突然厚起来。先跟着同一个拍子数，听节奏还在往前走时，伴奏怎样从薄变厚。 <a href="https://www.youtube.com/watch?v=SSbBvKaM6sk&t=36s">在 YouTube 打开官方 MV，从 0:36 播放</a></p><iframe width="560" height="315" style="max-width:100%; aspect-ratio:16 / 9; height:auto; min-height:200px" src="https://www.youtube.com/embed/SSbBvKaM6sk?start=36&amp;end=53" title="Blur《Song 2》官方 MV 主歌与副歌试听" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe><h2 id="用《Song-2》的吉他动机做-8-小节-A-B"><a href="#用《Song-2》的吉他动机做-8-小节-A-B" class="headerlink" title="用《Song 2》的吉他动机做 8 小节 A&#x2F;B"></a>用《Song 2》的吉他动机做 8 小节 A&#x2F;B</h2><p>这两段改编都用无词人声唱出《Song 2》的主旋律。吉他沿用 <strong>F5 → E♭5 → A♭5 → B♭5 → C5</strong>，吉他节奏和鼓型按练习重新编排。工程设成 <strong>4&#x2F;4、130 BPM</strong>，先编好第 5–8 小节的副歌，再给同一段副歌配两种开头。 <a href="https://bach.oktav.com/en/47dda5ab.pdf#page=2">《Song 2》授权乐谱预览</a> · <a href="https://www.hooktheory.com/theorytab/view/blur/song-2">主旋律对照</a></p><table><thead><tr><th>小节</th><th>A · 重编制一路延续</th><th>B · 轻编制直接接入副歌</th></tr></thead><tbody><tr><td>第 1–4 小节</td><td>左右两把失真吉他、贝斯和完整鼓型托住主旋律。</td><td>单把干净吉他和简单鼓点托住同一条旋律，一直演奏到副歌。</td></tr><tr><td>第 5–8 小节</td><td>第一拍加吊镲，失真吉他、贝斯和完整鼓组一起落下。</td><td>复制 A 的整段副歌，旋律、音符、声像和电平相同。</td></tr><tr><td></td><td></td><td></td></tr></tbody></table><p>两版都从约 <strong>0:07.0</strong> 听起。先听人声的高音怎样提前起唱，再听 <strong>0:07.5</strong> 低频和两侧的吉他怎样进来。B 的干净吉他和鼓点一路接上副歌，最容易听见的是伴奏音色和密度的变化。</p><p><strong>A · 失真吉他和完整鼓组持续到副歌</strong></p><p><audio controls preload="none" src="/audio/post-assets/music/pre-chorus-contrast/song-2-a-full-with-melody.m4a"></audio></p><p><strong>B · 干净吉他和简单鼓点直接接进副歌</strong></p><p><audio controls preload="none" src="/audio/post-assets/music/pre-chorus-contrast/song-2-b-light-with-melody.m4a"></audio></p><p>两段使用无词人声、电吉他、电贝斯和鼓的实录采样。 <a href="https://github.com/sfzinstruments/legato_vocal_tutorial">Karoryfer 人声采样</a> · <a href="https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html">FreePats 干净电吉他</a> · <a href="https://freepats.zenvoid.org/ElectricGuitar/distorted-electric-guitar.html">FreePats 失真电吉他</a> · <a href="https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html">FreePats 电贝斯</a> · <a href="https://github.com/sfzinstruments/karoryfer.big-rusty-drums">Karoryfer Big Rusty Drums</a></p><p>在 Cubase 里，先把人声、失真吉他、干净吉他、贝斯和鼓分轨。复制一份 8 小节做 B，只调整前四小节的伴奏。让主旋律跨过第 4、5 小节的交界，再检查副歌的推子和声像是否与 A 一致。这样可以听出同一个副歌怎样被前面的编配衬托出来。</p><h2 id="副歌转场效果对比"><a href="#副歌转场效果对比" class="headerlink" title="副歌转场效果对比"></a>副歌转场效果对比</h2><p><strong>B 版加吉他卡顿</strong></p><p>从 <strong>0:06.5</strong> 开始听。进副歌前会听到吉他短促地「咔、咔」两下，接着是人声的高音和 <strong>0:07.5</strong> 的副歌落拍。和上面的 B 版比较时，留意这两下怎样给转场加重音，鼓和主旋律仍沿着原来的节奏往前走。</p><p><audio controls preload="none" src="/audio/post-assets/music/pre-chorus-contrast/song-2-b-glitch-stutter.m4a"></audio></p><p>这个 glitch stutter（故障式卡顿）用了 B 版同一小截吉他重音，每次约 <strong>77 毫秒</strong>。把吉他片段稍微降采样，让音色粗一点，然后在第 4 小节<strong>第三拍</strong>和<strong>下一个十六分音符</strong>各放一次。</p><p><strong>B 版加倒放钢琴</strong></p><p>从 <strong>0:06.5</strong> 开始听。这次在 B 版伴奏上叠了一段倒放钢琴。钢琴从约 <strong>0:06.6</strong> 开始渐强，在 <strong>0:07.5</strong> 的副歌第一拍收住。听人声的高音起来时，钢琴怎样在下面把这两拍连到副歌。</p><p><audio controls preload="none" src="/audio/post-assets/music/pre-chorus-contrast/song-2-b-reverse-piano.m4a"></audio></p><p>用 Kawai 立式钢琴实录采样弹出副歌入口的 <strong>F–C–F</strong>，截取两拍做倒放，把音频片段的右边缘贴到第 5 小节第一拍。片段末端加一小段淡出，钢琴收住时鼓和主旋律继续走。 <a href="/posts/88bd663f.html">倒放钢琴的做法</a> · <a href="https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#UprightKW">FreePats 钢琴采样</a></p><p><strong>B 版叠加吉他卡顿和倒放钢琴</strong></p><p>两种效果沿用上面单独试听时的音量和位置。从 <strong>0:06.5</strong> 开始听，先留意钢琴渐强的开头，两下吉他重音还能不能分辨。再听 <strong>0:07.0–0:07.5</strong>，这时人声高音和钢琴渐强重叠，最适合对照听人声有没有被盖住。</p><p><audio controls preload="none" src="/audio/post-assets/music/pre-chorus-contrast/song-2-b-layered-transition.m4a"></audio></p>]]></content>
+    
+    
+    <categories>
+      
+      <category>music</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>Cubase</tag>
+      
+      <tag>编曲</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
     <title>效果器笔记｜Piano Reverse 倒放钢琴</title>
     <link href="/posts/88bd663f.html"/>
     <url>/posts/88bd663f.html</url>
