@@ -24,10 +24,10 @@
 <meta property="og:description" content="Piano Reverse（倒放钢琴）就是把一段钢琴音频从尾到头播放。正常的钢琴先听见清楚的击弦声，然后慢慢变弱。倒放时，弱弱的尾音先出现，声音逐渐变强，到原本击弦的位置突然收住。这种渐强很适合放在副歌或新和弦前面。">
 <meta property="og:locale" content="en_US">
 <meta property="article:published_time" content="2026-11-29T05:15:09.000Z">
-<meta property="article:modified_time" content="2026-12-04T18:01:55.511Z">
+<meta property="article:modified_time" content="2026-12-05T14:57:25.533Z">
 <meta property="article:author" content="Peixuan Hu">
-<meta property="article:tag" content="效果器">
 <meta property="article:tag" content="Cubase">
+<meta property="article:tag" content="效果器">
 <meta name="twitter:card" content="summary_large_image">
   
   
@@ -302,9 +302,9 @@
 
 <h2 id="对比试听"><a href="#对比试听" class="headerlink" title="对比试听"></a>对比试听</h2><p>两段都是同一个 C 大三和弦（C–E–G）。听 A 的开头和 B 的结尾，留意原本瞬间响起的击弦声，倒过来以后变成了渐强的终点。</p>
 <p><strong>A · 原声钢琴</strong></p>
-<p><audio controls preload="none" src="/audio/post-assets/music/piano-reverse/original.m4a"></audio></p>
+<p><audio controls preload="none" src="/audio/post-assets/music/effects/piano-reverse/original.m4a"></audio></p>
 <p><strong>B · 倒放钢琴</strong></p>
-<p><audio controls preload="none" src="/audio/post-assets/music/piano-reverse/reverse.m4a"></audio></p>
+<p><audio controls preload="none" src="/audio/post-assets/music/effects/piano-reverse/reverse.m4a"></audio></p>
 <h2 id="在-Cubase-里做倒放"><a href="#在-Cubase-里做倒放" class="headerlink" title="在 Cubase 里做倒放"></a>在 Cubase 里做倒放</h2><ol>
 <li><strong>先拿到钢琴音频。</strong> 如果手上是乐器轨的 MIDI，选中要倒放的和弦片段，点 <code>Edit → Render in Place → Render Settings</code>，再点 <code>Render</code>。想多留一点衰减，可以用 <code>Tail Size</code> 延长渲染尾部。已有 WAV 或录好的钢琴，可以直接进入下一步。 <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/cubase-pro/15.0/en/cubase_nuendo/topics/rendering_to_audio/rendering_to_audio_rendering_selections_t.html">Steinberg 的渲染步骤</a> · <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/cubase-artist/15.0/en/cubase_nuendo/topics/rendering_to_audio/rendering_to_audio_render_selection_r.html">尾音设置</a></li>
 <li><strong>倒放音频。</strong> 在工程窗口选中钢琴音频事件，点 <code>Audio → Processes → Reverse</code>。这个命令直接反转波形。 <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/cubase-pro/15.0/en/cubase_nuendo/topics/direct_offline_processing/direct_offline_processing_window_r.html">Steinberg 的处理菜单</a> · <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/cubase-pro/15.0/en/cubase_nuendo/topics/direct_offline_processing/direct_offline_processing_reverse_r.html">Reverse 说明</a></li>
@@ -332,6 +332,13 @@
   <a href="/categories/music/" class="category-chain-item">music</a>
   
   
+    <span>></span>
+    
+  <a href="/categories/music/effects/" class="category-chain-item">effects</a>
+  
+  
+
+  
 
       </span>
     
@@ -344,9 +351,9 @@
     <div class="post-meta">
       <i class="iconfont icon-tags"></i>
       
-        <a href="/tags/%E6%95%88%E6%9E%9C%E5%99%A8/" class="print-no-link">#效果器</a>
-      
         <a href="/tags/Cubase/" class="print-no-link">#Cubase</a>
+      
+        <a href="/tags/%E6%95%88%E6%9E%9C%E5%99%A8/" class="print-no-link">#效果器</a>
       
     </div>
   

@@ -1,0 +1,858 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-default-color-scheme=light>
+
+
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="apple-touch-icon" sizes="76x76" href="/img/avatar.png">
+  <link rel="icon" href="/img/avatar.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#2f4154">
+  <meta name="author" content="Peixuan Hu">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content="在 Cubase 的 Pitchbend 控制器栏画出先低后高的起音，用同一段合成器旋律对比试听，并了解常用的 Synth Lead 音源。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="编曲笔记｜Synth Lead 的弯音、滑音和常用音源">
+<meta property="og:url" content="https://peixuanhu.github.io/posts/3cdb8e96.html">
+<meta property="og:site_name" content="Peixuan&#39;s Page">
+<meta property="og:description" content="在 Cubase 的 Pitchbend 控制器栏画出先低后高的起音，用同一段合成器旋律对比试听，并了解常用的 Synth Lead 音源。">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-05T05:54:00.000Z">
+<meta property="article:modified_time" content="2026-12-05T14:57:25.532Z">
+<meta property="article:author" content="Peixuan Hu">
+<meta property="article:tag" content="编曲">
+<meta property="article:tag" content="Cubase">
+<meta property="article:tag" content="合成器">
+<meta name="twitter:card" content="summary_large_image">
+  
+  
+    <meta name="referrer" content="no-referrer-when-downgrade">
+  
+  
+  <title>编曲笔记｜Synth Lead 的弯音、滑音和常用音源 - Peixuan&#39;s Page</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/github-markdown-css/4.0.0/github-markdown.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/hint.css/2.7.0/hint.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1749284_hj8rtnfg7um.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1736178_lbnruvf0jn.css">
+
+
+<link  rel="stylesheet" href="/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
+  
+
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"peixuanhu.github.io","root":"/","version":"1.9.5","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"left","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":6},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false}},"search_path":"/local-search.xml","include_content_in_search":true};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/js/utils.js" ></script>
+  <script  src="/js/color-schema.js" ></script>
+  
+
+
+  
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>Peixuan&#39;s Blog</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/">
+                <i class="iconfont icon-home-fill"></i>
+                <span>Home</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>Archives</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/">
+                <i class="iconfont icon-category-fill"></i>
+                <span>Categories</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/tags/">
+                <i class="iconfont icon-tags-fill"></i>
+                <span>Tags</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/">
+                <i class="iconfont icon-user-fill"></i>
+                <span>About</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('/img/default.png') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="编曲笔记｜Synth Lead 的弯音、滑音和常用音源"></span>
+          
+        </div>
+
+        
+          
+  <div class="mt-3">
+    
+    
+      <span class="post-meta">
+        <i class="iconfont icon-date-fill" aria-hidden="true"></i>
+        <time datetime="2026-12-05 13:54" pubdate>
+          December 5, 2026 pm
+        </time>
+      </span>
+    
+  </div>
+
+  <div class="mt-1">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-chart"></i>
+        
+          3k words
+        
+      </span>
+    
+
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-clock-fill"></i>
+        
+        
+        
+          25 mins
+        
+      </span>
+    
+
+    
+    
+      
+        <span id="busuanzi_container_page_pv" style="display: none">
+          <i class="iconfont icon-eye" aria-hidden="true"></i>
+          <span id="busuanzi_value_page_pv"></span> views
+        </span>
+        
+      
+    
+  </div>
+
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+</div>
+
+  </header>
+
+  <main>
+    
+      
+
+<div class="container-fluid nopadding-x">
+  <div class="row nomargin-x">
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar" style="padding-left: 2rem; margin-right: -1rem">
+    <div id="toc">
+  <p class="toc-header">
+    <i class="iconfont icon-list"></i>
+    <span>Table of Contents</span>
+  </p>
+  <div class="toc-body" id="toc-body"></div>
+</div>
+
+
+
+  </aside>
+
+
+    </div>
+
+    <div class="col-lg-8 nopadding-x-md">
+      <div class="container nopadding-x-md" id="board-ctn">
+        <div id="board">
+          <article class="post-content mx-auto">
+            <h1 id="seo-header">编曲笔记｜Synth Lead 的弯音、滑音和常用音源</h1>
+            
+            
+              <div class="markdown-body">
+                
+                <p>一条 Synth Lead 旋律里，有些音会像唱歌时的滑入一样，先从低一点的地方起音，很快滑到目标音。Cubase 里可以把目标音写在钢琴卷帘上，再在下方的 <strong>Pitchbend（弯音）</strong>栏画一段短斜线。比如卷帘上写的是 <strong>E</strong>，弯音从 <strong>−2 个半音</strong>回到 <strong>0</strong>，听起来就是从 <strong>D</strong> 滑到 <strong>E</strong>，然后稳稳地停在 E。</p>
+<span id="more"></span>
+
+<h2 id="先听同一段旋律"><a href="#先听同一段旋律" class="headerlink" title="先听同一段旋律"></a>先听同一段旋律</h2><p>两段都是同一条干声合成器旋律，音色、节奏和音量设置相同。B 版在第 <strong>1、3、5</strong> 个音起头加了约 <strong>63 毫秒</strong>的弯音，从低两个半音滑回目标音。先听第一个音的起头，再听最后那个长音怎样滑上去、停在原来的音高。</p>
+<p><strong>A · 直接起音</strong></p>
+<p><audio controls preload="none" src="/audio/post-assets/music/synth-lead-pitchbend/straight.m4a"></audio></p>
+<p><strong>B · 从低两个半音滑入</strong></p>
+<p><audio controls preload="none" src="/audio/post-assets/music/synth-lead-pitchbend/scoop.m4a"></audio></p>
+<h2 id="在-Cubase-15-里画-Pitchbend"><a href="#在-Cubase-15-里画-Pitchbend" class="headerlink" title="在 Cubase 15 里画 Pitchbend"></a>在 Cubase 15 里画 Pitchbend</h2><ol>
+<li><strong>先设音源的弯音范围。</strong> 新建乐器轨，选一个比较干的 Lead 音色。以 Retrologue 2 为例，在 <code>Synth</code> 页的 <code>Main</code> 区把 <code>Pitchbend Down/Up</code> 设成向下、向上各 <strong>2 个半音</strong>。练习时先关掉 <code>Glide</code> 和延迟，弯音的起点更容易听清。 <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/retrologue/2.5/en/halion/topics/retrologue/retrologue_main_section_r.html">Retrologue 的弯音参数</a></li>
+<li><strong>打开下方的弯音栏。</strong> 双击一个 MIDI 片段进入 <code>Key Editor</code>（键盘编辑器），在底部点 <code>Create Controller Lane</code>，选 <code>Pitchbend</code>。如果底栏被隐藏，用工具栏的 <code>Set up Window Layout</code> 打开 <code>Controller Lanes</code>。 <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/cubase-pro/15.0/en/cubase_nuendo/topics/midi_editors/midi_editors_pitchbend_events_adding_t.html">创建弯音控制器栏</a> · <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/cubase-pro/16.0/en/cubase_nuendo/topics/midi_editors/midi_editors_controller_display_r.html">显示控制器栏</a></li>
+<li><strong>把半音网格和音源对齐。</strong> 在 Pitchbend 栏点 <code>Set up Grid</code>，打开 <code>Show Semitones Grid</code>，设 <code>Up = +2</code>、<code>Down = −2</code>。需要整半音时，可以打开 <code>Snap Pitchbend Events</code>。这套网格用来读数和定位，实际弯了多少由音源预设的弯音范围决定。换一个预设后，记得再核对两处。 <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/cubase-pro/15.0/en/cubase_nuendo/topics/midi_editors/midi_editors_grid_settings_r.html">Cubase 半音网格说明</a></li>
+<li><strong>画两个点，再把它们连成斜坡。</strong> 为 MIDI 片段留一点起音前的空间，在第 2 拍写一个四分音符 <strong>E</strong>。用 <code>Draw</code> 在弯音栏画下表的两个点。用选择工具点中 <strong>−2</strong> 的起点，在顶部信息栏把 <code>Curve Type</code> 改成 <code>Ramp/Curve</code>。想改弯曲程度，可以拖动两点之间的手柄。 <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/cubase-pro/15.0/en/cubase_nuendo/topics/midi_editors/midi_editors_pitchbend_editing_t.html">Cubase 曲线编辑</a> · <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/cubase-pro/15.0/en/cubase_nuendo/topics/midi_editors/midi_editors_smooth_transitions_cc_creating_t.html">曲线与插值</a></li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>控制点</th>
+<th>时间</th>
+<th>弯音值</th>
+<th>听感</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>起点</td>
+<td>E 起音前几毫秒，放在前一个音的发声结束之后</td>
+<td>−2 半音</td>
+<td>E 一响就是接近 D 的音高</td>
+</tr>
+<tr>
+<td>回中</td>
+<td>E 起音后约 63 毫秒，在 120 BPM 下约为一个三十二分音符</td>
+<td>0</td>
+<td>滑到 E，余下的音保持原音高</td>
+</tr>
+</tbody></table>
+<p>把弯音放在句首、重拍或长音上比较容易听出来。想再轻一点，可以把起点改成 <strong>−1 半音</strong>，或把回中的位置往左挪。想让长音收尾往下掉，就在音符后半段从 <strong>0</strong> 画到负值，等尾音结束后补一个 <strong>0</strong>，让下一个音正常起音。普通 MIDI Pitchbend 会影响同一 MIDI 通道上正在发声的音，把需要独立弯音的 Lead 放在单独的乐器轨上最省事。 <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/cubase-pro/15.0/en/cubase_nuendo/topics/note_expression/note_expression_midi_controllers_c.html">Steinberg 的 MIDI 控制消息说明</a></p>
+<p>有带弯音轮的 MIDI 键盘，也可以先把轮子往下推住，弹下目标音后松手，再到 <code>Pitchbend</code> 栏微调回中的位置。听起来像突然跳了一个音时，检查起点的 <code>Curve Type</code> 是否仍为 <code>Step</code>。下一颗音也偏低时，检查前一个动作最后有没有回到 <strong>0</strong>。</p>
+<h3 id="踩坑实例｜网格显示-2，C-却滑到了-E♭"><a href="#踩坑实例｜网格显示-2，C-却滑到了-E♭" class="headerlink" title="踩坑实例｜网格显示 +2，C 却滑到了 E♭"></a>踩坑实例｜网格显示 +2，C 却滑到了 E♭</h3><p>在卷帘上写了一颗长 <strong>C</strong>，把它的尾部从 <strong>0</strong> 上弯到网格顶端的 <strong>+2</strong>，想听到 <strong>C → D</strong>。当时 Retrologue 2 的 <code>Pitchbend Up</code> 设成了 <strong>+3</strong>。网格顶端对应满幅上弯，音源收到后实际升了三个半音，所以落在 <strong>E♭</strong>。把 Retrologue 的 <code>Up</code> 改成 <strong>+2</strong> 后，同一条曲线就会落到 <strong>D</strong>。 <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/cubase-pro/15.0/en/cubase_nuendo/topics/midi_editors/midi_editors_grid_settings_r.html">Cubase 半音网格说明</a> · <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/retrologue/2.5/en/halion/topics/retrologue/retrologue_main_section_r.html">Retrologue 的弯音参数</a></p>
+<p>如果想保留音源的 <strong>+3</strong> 上弯范围，就把 Cubase 网格的 <code>Up</code> 也改成 <strong>+3</strong>，再把终点拖到新的 <strong>+2</strong> 线上。只改网格会重新标注刻度，原来的弯音点仍然是满幅。可以单独播放弯音，再弹一个没有弯音的 <strong>D</strong> 来核对落点。</p>
+<h3 id="把时间格和弯音幅度调细"><a href="#把时间格和弯音幅度调细" class="headerlink" title="把时间格和弯音幅度调细"></a>把时间格和弯音幅度调细</h3><ul>
+<li><strong>横向调时间。</strong> 在 <code>Key Editor</code> 顶部打开 <code>Snap</code>，把 <code>Snap Type</code> 设为 <code>Grid</code>，再将 <code>Grid Type</code> 设为 <code>Use Quantize</code>。在 <code>Quantize Presets</code> 选 <strong>1&#x2F;32</strong> 或 <strong>1&#x2F;64</strong>，时间格就会变细。想把点放在两条格线之间，可以放大时间轴，临时关掉顶部的 <code>Snap</code>。 <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/cubase-pro/15.0/en/cubase_nuendo/topics/midi_editors/midi_editors_key_editor_toolbar_r.html">键盘编辑器工具栏</a></li>
+<li><strong>纵向调弯音幅度。</strong> 保持 <code>Show Semitones Grid</code> 开启，关掉 Pitchbend 栏左下角、齿轮旁的 <code>Snap Pitchbend Events</code>。拉高控制器栏，就能把点放在整半音之间。比如把点放在 <strong>0</strong> 和 <strong>+1</strong> 的中间，就是约 <strong>+0.5 半音（+50 音分）</strong>，前提是网格和音源的范围已经对齐。 <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/cubase-pro/15.0/en/cubase_nuendo/topics/midi_editors/midi_editors_pitchbend_controller_lanes_r.html">Pitchbend 控制器栏</a></li>
+</ul>
+<h2 id="两个音连起来，用-Glide"><a href="#两个音连起来，用-Glide" class="headerlink" title="两个音连起来，用 Glide"></a>两个音连起来，用 Glide</h2><p>如果要听见完整的 <strong>D → E</strong> 换音，可以在卷帘里分别写 D 和 E，让合成器自己滑过去。以 Retrologue 2 为例，在 <code>Synth</code> 页的 <code>Voice</code> 区打开 <code>Mono</code>、<code>Glide</code> 和 <code>Fingered</code>，让 <strong>D 的尾端与 E 的开头稍微重叠</strong>，先试 <strong>60–100 毫秒</strong>的 <code>Glide Time</code>。重叠负责触发滑音，<code>Glide Time</code> 决定滑多久。想直接比较两种写法，可以复制片段，把其中一版的 Pitchbend 事件清掉，再试这两个重叠的音。 <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/retrologue/2.5/en/halion/topics/retrologue/retrologue_voice_section_r.html">Retrologue 的 Mono、Glide 与 Fingered 参数</a></p>
+<h3 id="音符已经重叠，滑音还是没生效"><a href="#音符已经重叠，滑音还是没生效" class="headerlink" title="音符已经重叠，滑音还是没生效"></a>音符已经重叠，滑音还是没生效</h3><p>用 Retrologue 2 的 <strong>Condensate</strong> 预设试了两颗重叠的 C 和 D。<code>Mono</code>、<code>Glide</code>、<code>Fing</code> 都开着，把 <code>Glide Time</code> 调长后还是听不出明显的滑音。把 <code>Voice</code> 区的 <code>Trigger Mode</code> 从 <strong>Normal</strong> 切到 <strong>Legato</strong> 后，就听到了 C 连续滑到 D。</p>
+<p><code>Normal</code> 会在换音时触发新音，新的起音可能盖住滑音。<code>Legato</code> 让包络延续，音高变化更容易听清。想做一口气滑过去的 Lead，遇到音符已经重叠却听起来仍像分开弹的情况，可以先试 <code>Trigger Mode → Legato</code>。 <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/retrologue/2.5/en/halion/topics/retrologue/retrologue_voice_section_r.html">Retrologue 的触发模式说明</a></p>
+<h2 id="常用的-Synth-Lead-音源"><a href="#常用的-Synth-Lead-音源" class="headerlink" title="常用的 Synth Lead 音源"></a>常用的 Synth Lead 音源</h2><table>
+<thead>
+<tr>
+<th>音源</th>
+<th>适合做什么</th>
+<th>从哪里下手</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Steinberg Retrologue 2</strong></td>
+<td>复古单音主旋律、偏厚的模拟风格 Lead。Cubase 15 Artist 和 Pro 包含它。</td>
+<td>用一只锯齿波起步，稍关低通，开 <code>Mono</code>。需要滑音时在 <code>Voice</code> 区开 <code>Glide</code>。 <a target="_blank" rel="noopener" href="https://www.steinberg.help/r/retrologue/2.5/en">官方手册</a> · <a target="_blank" rel="noopener" href="https://www.steinberg.net/de/cubase/compare-editions/">Cubase 15 版本说明</a></td>
+</tr>
+<tr>
+<td><strong>Steinberg HALion Sonic + Flux</strong></td>
+<td>想快速从现成音色挑一条 Lead。Cubase 15 Elements 也包含 HALion Sonic 和 Flux。</td>
+<td>在 Flux 的预设里找 Lead，挑一个起音清楚、空间感较少的预设。先用弯音轮听满幅下弯有多深，再设 Cubase 网格。 <a target="_blank" rel="noopener" href="https://www.steinberg.net/cubase/learn/recording-audio/">Cubase 15 音源说明</a></td>
+</tr>
+<tr>
+<td><strong>Vital</strong></td>
+<td>免费入门的波表合成器。适合清亮的电子流行 Lead，也能靠波形变形做出更锋利的起音。</td>
+<td>用 <strong>Basic</strong> 版的初始化音色，从一只锯齿波开始。先把弯音画清楚，再试用包络扫一点波表位置。 <a target="_blank" rel="noopener" href="https://vital.audio/">Vital 官网</a></td>
+</tr>
+<tr>
+<td><strong>Xfer Serum 2</strong></td>
+<td>明亮、带颗粒感或更强烈的 EDM 主旋律。适合用波表变形改变音头。</td>
+<td>先选单振荡器的波表 Lead，听清单音中心，再逐步加 <code>Unison</code>，找出宽度和音高辨识度之间的平衡。 <a target="_blank" rel="noopener" href="https://xferrecords.com/products/serum-2">Serum 2 官网</a></td>
+</tr>
+<tr>
+<td><strong>Arturia Pigments</strong></td>
+<td>有电影感、音色会随长音渐变的 Lead。它有虚拟模拟、波表等多种合成引擎。</td>
+<td>先用虚拟模拟引擎做一个清楚的音头，再加轻一点的波表层，让滤波或波表位置随长音变化。 <a target="_blank" rel="noopener" href="https://www.arturia.com/products/software-instruments/pigments/overview">Pigments 官网</a></td>
+</tr>
+</tbody></table>
+<p>如果只是想做出开头那种「先低后高」的起音，手头有一个肯响应 Pitchbend 的 Lead 就能练。给两小节旋律的第一颗音和最后一颗长音各画一次，循环播放，听它们什么时候滑到和弦上。</p>
+
+                
+              </div>
+            
+            <hr/>
+            <div>
+              <div class="post-metas my-3">
+  
+    <div class="post-meta mr-3 d-flex align-items-center">
+      <i class="iconfont icon-category"></i>
+      
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/music/" class="category-chain-item">music</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
+    </div>
+  
+  
+    <div class="post-meta">
+      <i class="iconfont icon-tags"></i>
+      
+        <a href="/tags/%E7%BC%96%E6%9B%B2/" class="print-no-link">#编曲</a>
+      
+        <a href="/tags/Cubase/" class="print-no-link">#Cubase</a>
+      
+        <a href="/tags/%E5%90%88%E6%88%90%E5%99%A8/" class="print-no-link">#合成器</a>
+      
+    </div>
+  
+</div>
+
+
+              
+  
+
+  <div class="license-box my-3">
+    <div class="license-title">
+      <div>编曲笔记｜Synth Lead 的弯音、滑音和常用音源</div>
+      <div>https://peixuanhu.github.io/posts/3cdb8e96.html</div>
+    </div>
+    <div class="license-meta">
+      
+        <div class="license-meta-item">
+          <div>Author</div>
+          <div>Peixuan Hu</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>Posted on</div>
+          <div>December 5, 2026</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>Updated on</div>
+          <div>December 5, 2026</div>
+        </div>
+      
+      
+        <div class="license-meta-item">
+          <div>Licensed under</div>
+          <div>
+            
+              
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="BY - Attribution">
+                    <i class="iconfont icon-by"></i>
+                  </span>
+                </a>
+              
+            
+          </div>
+        </div>
+      
+    </div>
+    <div class="license-icon iconfont"></div>
+  </div>
+
+
+
+              
+                <div class="post-prevnext my-3">
+                  <article class="post-prev col-6">
+                    
+                    
+                      <a href="/posts/a61e7c4d.html" title="Drum and Bass 入门｜从 Jungle 到 Neurofunk 的八首代表作">
+                        <i class="iconfont icon-arrowleft"></i>
+                        <span class="hidden-mobile">Drum and Bass 入门｜从 Jungle 到 Neurofunk 的八首代表作</span>
+                        <span class="visible-mobile">Previous</span>
+                      </a>
+                    
+                  </article>
+                  <article class="post-next col-6">
+                    
+                    
+                      <a href="/posts/7ee995a1.html" title="大六和弦">
+                        <span class="hidden-mobile">大六和弦</span>
+                        <span class="visible-mobile">Next</span>
+                        <i class="iconfont icon-arrowright"></i>
+                      </a>
+                    
+                  </article>
+                </div>
+              
+            </div>
+
+            
+  
+  
+    <article id="comments" lazyload>
+      
+  <script type="text/javascript">
+    Fluid.utils.loadComments('#comments', function() {
+      var light = 'github-light';
+      var dark = 'github-dark';
+      var schema = document.documentElement.getAttribute('data-user-color-scheme');
+      if (schema === 'dark') {
+        schema = dark;
+      } else {
+        schema = light;
+      }
+      window.UtterancesThemeLight = light;
+      window.UtterancesThemeDark = dark;
+      var s = document.createElement('script');
+      s.setAttribute('src', 'https://utteranc.es/client.js');
+      s.setAttribute('repo', 'peixuanhu/peixuanhu.github.io');
+      s.setAttribute('issue-term', 'pathname');
+      
+      s.setAttribute('label', 'utterances');
+      
+      s.setAttribute('theme', schema);
+      s.setAttribute('crossorigin', 'anonymous');
+      document.getElementById('comments').appendChild(s);
+    })
+  </script>
+  <noscript>Please enable JavaScript to view the comments</noscript>
+
+
+    </article>
+  
+
+
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+  
+  
+
+
+
+
+
+
+
+
+
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">Search</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">Keyword</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+       <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a> 
+    </div>
+  
+  
+    <div class="statistics">
+  
+  
+
+  
+    
+      <span id="busuanzi_container_site_pv" style="display: none">
+        Views: 
+        <span id="busuanzi_value_site_pv"></span>
+        
+      </span>
+    
+    
+      <span id="busuanzi_container_site_uv" style="display: none">
+        Visitors: 
+        <span id="busuanzi_value_site_uv"></span>
+        
+      </span>
+    
+    
+  
+</div>
+
+  
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+  
+    <script  src="/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.20.1/tocbot.min.js', function() {
+    var toc = jQuery('#toc');
+    if (toc.length === 0 || !window.tocbot) { return; }
+    var boardCtn = jQuery('#board-ctn');
+    var boardTop = boardCtn.offset().top;
+
+    window.tocbot.init(Object.assign({
+      tocSelector     : '#toc-body',
+      contentSelector : '.markdown-body',
+      linkClass       : 'tocbot-link',
+      activeLinkClass : 'tocbot-active-link',
+      listClass       : 'tocbot-list',
+      isCollapsedClass: 'tocbot-is-collapsed',
+      collapsibleClass: 'tocbot-is-collapsible',
+      scrollSmooth    : true,
+      includeTitleTags: true,
+      headingsOffset  : -boardTop,
+    }, CONFIG.toc));
+    if (toc.find('.toc-list-item').length > 0) {
+      toc.css('visibility', 'visible');
+    }
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('tocbot' in window) {
+        tocbot.refresh();
+        var toc = jQuery('#toc');
+        if (toc.length === 0 || !tocbot) {
+          return;
+        }
+        if (toc.find('.toc-list-item').length > 0) {
+          toc.css('visibility', 'visible');
+        }
+      }
+    });
+  });
+</script>
+
+
+  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
+
+  <script>Fluid.plugins.codeWidget();</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/4.3.1/anchor.min.js', function() {
+    window.anchors.options = {
+      placement: CONFIG.anchorjs.placement,
+      visible  : CONFIG.anchorjs.visible
+    };
+    if (CONFIG.anchorjs.icon) {
+      window.anchors.options.icon = CONFIG.anchorjs.icon;
+    }
+    var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+    var res = [];
+    for (var item of el) {
+      res.push('.markdown-body > ' + item.trim());
+    }
+    if (CONFIG.anchorjs.placement === 'left') {
+      window.anchors.options.class = 'anchorjs-link-left';
+    }
+    window.anchors.add(res.join(', '));
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('anchors' in window) {
+        anchors.removeAll();
+        var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+        var res = [];
+        for (var item of el) {
+          res.push('.markdown-body > ' + item.trim());
+        }
+        if (CONFIG.anchorjs.placement === 'left') {
+          anchors.options.class = 'anchorjs-link-left';
+        }
+        anchors.add(res.join(', '));
+      }
+    });
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js', function() {
+    Fluid.plugins.fancyBox();
+  });
+</script>
+
+
+  <script>Fluid.plugins.imageCaption();</script>
+
+  
+      <script>
+        if (!window.MathJax) {
+          window.MathJax = {
+            tex    : {
+              inlineMath: { '[+]': [['$', '$']] }
+            },
+            loader : {
+              load: ['ui/lazy']
+            },
+            options: {
+              renderActions: {
+                insertedScript: [200, () => {
+                  document.querySelectorAll('mjx-container').forEach(node => {
+                    let target = node.parentNode;
+                    if (target.nodeName.toLowerCase() === 'li') {
+                      target.parentNode.classList.add('has-jax');
+                    }
+                  });
+                }, '', false]
+              }
+            }
+          };
+        } else {
+          MathJax.startup.document.state(0);
+          MathJax.texReset();
+          MathJax.typeset();
+          MathJax.typesetPromise();
+        }
+
+        Fluid.events.registerRefreshCallback(function() {
+          if ('MathJax' in window && MathJax.startup.document && typeof MathJax.startup.document.state === 'function') {
+            MathJax.startup.document.state(0);
+            MathJax.texReset();
+            MathJax.typeset();
+            MathJax.typesetPromise();
+          }
+        });
+      </script>
+    
+
+  <script  src="https://lib.baomitu.com/mathjax/3.2.2/es5/tex-mml-chtml.js" ></script>
+
+  <script  src="/js/local-search.js" ></script>
+
+  <script defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js" ></script>
+
+
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">Blog works best with JavaScript enabled</div>
+  </noscript>
+</body>
+</html>
